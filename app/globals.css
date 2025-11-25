@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* <CHANGE> Updated to match The Weird Founder brand colors */
+  --background: #fffbf7;
+  --foreground: #2b2520;
+  --card: #faf7f2;
+  --card-foreground: #2b2520;
+  --popover: #fffbf7;
+  --popover-foreground: #2b2520;
+  --primary: #8b6f47;
+  --primary-foreground: #fffbf7;
+  --secondary: #f5e6d3;
+  --secondary-foreground: #2b2520;
+  --muted: #e8dcc8;
+  --muted-foreground: #8b6f47;
+  --accent: #8b6f47;
+  --accent-foreground: #fffbf7;
+  --destructive: #dc2626;
+  --destructive-foreground: #fffbf7;
+  --border: #e8dcc8;
+  --input: #faf7f2;
+  --ring: #8b6f47;
+  --chart-1: #8b6f47;
+  --chart-2: #d4a574;
+  --chart-3: #c9945c;
+  --chart-4: #a0826d;
+  --chart-5: #9b8b7e;
+  --radius: 0rem;
+  --sidebar: #fffbf7;
+  --sidebar-foreground: #2b2520;
+  --sidebar-primary: #8b6f47;
+  --sidebar-primary-foreground: #fffbf7;
+  --sidebar-accent: #f5e6d3;
+  --sidebar-accent-foreground: #2b2520;
+  --sidebar-border: #e8dcc8;
+  --sidebar-ring: #8b6f47;
+}
+
+.dark {
+  --background: #1f1a16;
+  --foreground: #f5e6d3;
+  --card: #2b2520;
+  --card-foreground: #f5e6d3;
+  --popover: #1f1a16;
+  --popover-foreground: #f5e6d3;
+  --primary: #d4a574;
+  --primary-foreground: #1f1a16;
+  --secondary: #3d342c;
+  --secondary-foreground: #f5e6d3;
+  --muted: #4a3f36;
+  --muted-foreground: #d4a574;
+  --accent: #d4a574;
+  --accent-foreground: #1f1a16;
+  --destructive: #ef4444;
+  --destructive-foreground: #1f1a16;
+  --border: #4a3f36;
+  --input: #2b2520;
+  --ring: #d4a574;
+  --chart-1: #d4a574;
+  --chart-2: #8b6f47;
+  --chart-3: #a0826d;
+  --chart-4: #c9945c;
+  --chart-5: #b8956a;
+  --sidebar: #1f1a16;
+  --sidebar-foreground: #f5e6d3;
+  --sidebar-primary: #d4a574;
+  --sidebar-primary-foreground: #1f1a16;
+  --sidebar-accent: #3d342c;
+  --sidebar-accent-foreground: #f5e6d3;
+  --sidebar-border: #4a3f36;
+  --sidebar-ring: #d4a574;
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Courier New", "Press Start 2P", monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
